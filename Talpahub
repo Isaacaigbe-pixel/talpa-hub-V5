@@ -1,0 +1,283 @@
+local Players = game:GetService('Players')
+local UserInputService = game:GetService('UserInputService')
+local TweenService = game:GetService('TweenService')
+local RunService = game:GetService('RunService')
+local screengui_46 = Instance.new("ScreenGui")
+
+screengui_46.Name = "Talpahub_AllowV2"
+screengui_46.ResetOnSpawn = false
+local frame_907 = Instance.new("Frame")
+
+frame_907.Size = UDim2.new(0, 250, 0, 140)
+frame_907.Position = UDim2.new(0.5, -125, 0.5, -70)
+frame_907.BackgroundColor3 = Color3.fromRGB(10, 10, 10)
+frame_907.BackgroundTransparency = 0.1
+local uicorner_684 = Instance.new("UICorner")
+
+uicorner_684.CornerRadius = UDim.new(0, 18)
+local uistroke_356 = Instance.new("UIStroke")
+
+uistroke_356.Color = Color3.fromRGB(0, 255, 230)
+uistroke_356.Thickness = 2.5
+frame_907.InputBegan:Connect(function(O, J) end)
+UserInputService.InputChanged:Connect(function(O, J) end)
+RunService.RenderStepped:Connect(function(O, J, S)
+    local calc_1 = (O.Position - O.Position)
+    local calc_2 = (frame_907.Position.X.Offset + calc_1.X)
+    local calc_3 = (frame_907.Position.Y.Offset + calc_1.Y)
+    local v4 = frame_907.Position.Lerp(frame_907.Position, UDim2.new(frame_907.Position.X.Scale, calc_2, frame_907.Position.Y.Scale, calc_3), 0.15)
+    frame_907.Position = v4
+end)
+UserInputService.InputEnded:Connect(function() end)
+local textlabel_1 = Instance.new("TextLabel")
+
+textlabel_1.Size = UDim2.new(1, 0, 0, 45)
+textlabel_1.Text = "talpa HUB Friends Toggle"
+textlabel_1.TextColor3 = Color3.fromRGB(0, 255, 230)
+textlabel_1.Font = Font.Michroma
+textlabel_1.TextSize = 14
+textlabel_1.BackgroundTransparency = 1
+local textbutton_708 = Instance.new("TextButton")
+
+textbutton_708.Size = UDim2.new(0.85, 0, 0, 60)
+textbutton_708.Position = UDim2.new(0.075, 0, 0, 55)
+textbutton_708.BackgroundColor3 = Color3.fromRGB(25, 45, 45)
+textbutton_708.Text = "🔓 DISALLOW"
+textbutton_708.TextColor3 = Color3.fromRGB(255, 255, 255)
+textbutton_708.Font = Font.GothamBlack
+textbutton_708.TextSize = 15
+textbutton_708.AutoButtonColor = false
+local uicorner_493 = Instance.new("UICorner")
+
+uicorner_493.CornerRadius = UDim.new(0, 12)
+local uistroke_560 = Instance.new("UIStroke")
+
+uistroke_560.Color = Color3.fromRGB(200, 50, 50)
+uistroke_560.Thickness = 2
+uistroke_560.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+local frame_243 = Instance.new("Frame")
+
+frame_243.Size = UDim2.new(0, 10, 0, 10)
+frame_243.Position = UDim2.new(1, -25, 0.5, -5)
+frame_243.BackgroundColor3 = Color3.fromRGB(200, 50, 50)
+local uicorner_286 = Instance.new("UICorner")
+
+uicorner_286.CornerRadius = UDim.new(1, 0)
+textbutton_708.MouseButton1Click:Connect(function(O, J)
+    local Workspace = game:GetService('Workspace')
+    local v2 = Workspace:GetDescendants()
+    textbutton_708.Text = "NOT FOUND"
+    textbutton_708.Text = "1.00s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.99s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.98s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.97s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.96s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.95s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.94s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.93s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.92s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.91s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.90s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.89s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.88s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.87s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.86s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.85s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.84s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.83s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.82s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.81s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.80s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.79s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.78s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.77s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.76s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.75s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.74s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.73s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.72s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.71s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.70s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.69s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.68s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.67s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.66s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.65s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.64s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.63s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.62s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.61s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.60s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.59s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.58s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.57s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.56s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.55s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.54s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.53s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.52s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.51s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.50s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.49s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.48s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.47s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.46s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.45s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.44s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.43s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.42s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.41s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.40s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.39s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.38s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.37s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.36s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.35s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.34s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.33s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.32s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.31s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.30s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.29s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.28s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.27s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.26s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.25s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.24s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.23s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.22s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.21s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.20s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.19s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.18s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.17s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.16s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.15s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.14s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.13s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.12s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.11s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.10s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.09s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.08s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.07s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.06s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.05s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.04s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.03s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.02s"
+    task.wait(0.01)
+    textbutton_708.Text = "0.01s"
+    task.wait(0.01)
+    textbutton_708.Text = "🔒 ALLOW"
+end)
+textbutton_708.MouseEnter:Connect(function(O)
+    local v1 = TweenService:Create(TweenService, textbutton_708, TweenInfo.new(0.2), {
+    BackgroundColor3 = Color3.fromRGB(40, 70, 70)
+})
+    local v2 = v1:Play()
+end)
+textbutton_708.MouseLeave:Connect(function(O)
+    local v1 = TweenService:Create(TweenService, textbutton_708, TweenInfo.new(0.2), {
+    BackgroundColor3 = Color3.fromRGB(25, 45, 45)
+})
+    local v2 = v1:Play()
+end)
